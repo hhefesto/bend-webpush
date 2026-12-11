@@ -1,0 +1,362 @@
+{
+  "nodes": {
+    "bend-collections": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794253068,
+        "narHash": "sha256-EJX/47lzuIiCoOaE5B30K5E3FuUu/6XcQ85RIOTY6ms=",
+        "owner": "Giulio2002",
+        "repo": "bend-collections",
+        "rev": "4a2821dbcaeb8b57f6a6c61e18483750aedae07d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Giulio2002",
+        "repo": "bend-collections",
+        "rev": "4a2821dbcaeb8b57f6a6c61e18483750aedae07d",
+        "type": "github"
+      }
+    },
+    "bend-crypto": {
+      "inputs": {
+        "bend-frp": [
+          "bend-frp"
+        ],
+        "bend-sha2": "bend-sha2",
+        "bend-wire": "bend-wire_2",
+        "nixpkgs": [
+          "bend-crypto",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797020820,
+        "narHash": "sha256-JDTgOsNNUUz5+Hf8/t1keWnFQoJDD818ojrVoBIJ2/k=",
+        "owner": "hhefesto",
+        "repo": "bend-crypto",
+        "rev": "369ee12cf7ad06636c2b39ca34dc7885bdf5dda2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-crypto",
+        "type": "github"
+      }
+    },
+    "bend-frp": {
+      "inputs": {
+        "bend2": "bend2",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797015343,
+        "narHash": "sha256-i58etKXtY0+qYqRpumJ33wKM/usFaaVYIq1LG6hdcJY=",
+        "owner": "hhefesto",
+        "repo": "bend-frp",
+        "rev": "71335170c05dd313b30558bbeebc574c68365e37",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-frp",
+        "type": "github"
+      }
+    },
+    "bend-json": {
+      "inputs": {
+        "bend-frp": [
+          "bend-frp"
+        ],
+        "bend-time": "bend-time",
+        "nixpkgs": [
+          "bend-json",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797019106,
+        "narHash": "sha256-pWFhbsEAc+bl4jtW5Ps7r36Ldd6C/UPnvurV1BMiw7w=",
+        "owner": "hhefesto",
+        "repo": "bend-json",
+        "rev": "c93e927e16ec717199eb7c9d818020465177fbe4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-json",
+        "type": "github"
+      }
+    },
+    "bend-radix": {
+      "inputs": {
+        "bend-frp": [
+          "bend-frp"
+        ],
+        "nixpkgs": [
+          "bend-radix",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796995256,
+        "narHash": "sha256-cmdm5jyLIvnHsDxEecryil7u7f0fX9Qb5m9Ve/LhmFc=",
+        "owner": "hhefesto",
+        "repo": "bend-radix",
+        "rev": "be1eb78fe354d18619b017c5d83a47cde8cd522e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-radix",
+        "type": "github"
+      }
+    },
+    "bend-sha2": {
+      "inputs": {
+        "bend-frp": [
+          "bend-crypto",
+          "bend-frp"
+        ],
+        "bend-wire": "bend-wire",
+        "nixpkgs": [
+          "bend-crypto",
+          "bend-sha2",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797020799,
+        "narHash": "sha256-aqtoB8ffwxHJuoTsH2ITorvK4GYqh58EigoROR1cvX8=",
+        "owner": "hhefesto",
+        "repo": "bend-sha2",
+        "rev": "2fd60f737aa7bc1f1edcac059d55d31ca7909f6b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-sha2",
+        "type": "github"
+      }
+    },
+    "bend-sha2_2": {
+      "inputs": {
+        "bend-frp": [
+          "bend-frp"
+        ],
+        "bend-wire": "bend-wire_3",
+        "nixpkgs": [
+          "bend-sha2",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797020799,
+        "narHash": "sha256-aqtoB8ffwxHJuoTsH2ITorvK4GYqh58EigoROR1cvX8=",
+        "owner": "hhefesto",
+        "repo": "bend-sha2",
+        "rev": "2fd60f737aa7bc1f1edcac059d55d31ca7909f6b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-sha2",
+        "type": "github"
+      }
+    },
+    "bend-time": {
+      "inputs": {
+        "bend-frp": [
+          "bend-json",
+          "bend-frp"
+        ],
+        "nixpkgs": [
+          "bend-json",
+          "bend-time",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796969783,
+        "narHash": "sha256-lL+RXxT6w4l/c8ZGezk7GODiOmVGOgOjid5TQ/0JvbE=",
+        "owner": "hhefesto",
+        "repo": "bend-time",
+        "rev": "a90d96e3c9d9094b738486c30eb16aa29566c5ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-time",
+        "type": "github"
+      }
+    },
+    "bend-wire": {
+      "inputs": {
+        "bend-frp": [
+          "bend-crypto",
+          "bend-sha2",
+          "bend-frp"
+        ],
+        "nixpkgs": [
+          "bend-crypto",
+          "bend-sha2",
+          "bend-wire",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797017385,
+        "narHash": "sha256-VuFri9QktqL4CLqBXhmN6IJsTZxbrVya0NnCofJBoOc=",
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "rev": "5347ebf52931e0b19af0b7fd844d0b0bf2471788",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "type": "github"
+      }
+    },
+    "bend-wire_2": {
+      "inputs": {
+        "bend-frp": [
+          "bend-crypto",
+          "bend-frp"
+        ],
+        "nixpkgs": [
+          "bend-crypto",
+          "bend-wire",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797017385,
+        "narHash": "sha256-VuFri9QktqL4CLqBXhmN6IJsTZxbrVya0NnCofJBoOc=",
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "rev": "5347ebf52931e0b19af0b7fd844d0b0bf2471788",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "type": "github"
+      }
+    },
+    "bend-wire_3": {
+      "inputs": {
+        "bend-frp": [
+          "bend-sha2",
+          "bend-frp"
+        ],
+        "nixpkgs": [
+          "bend-sha2",
+          "bend-wire",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797017385,
+        "narHash": "sha256-VuFri9QktqL4CLqBXhmN6IJsTZxbrVya0NnCofJBoOc=",
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "rev": "5347ebf52931e0b19af0b7fd844d0b0bf2471788",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "type": "github"
+      }
+    },
+    "bend-wire_4": {
+      "inputs": {
+        "bend-frp": [
+          "bend-frp"
+        ],
+        "nixpkgs": [
+          "bend-wire",
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797017385,
+        "narHash": "sha256-VuFri9QktqL4CLqBXhmN6IJsTZxbrVya0NnCofJBoOc=",
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "rev": "5347ebf52931e0b19af0b7fd844d0b0bf2471788",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhefesto",
+        "repo": "bend-wire",
+        "type": "github"
+      }
+    },
+    "bend2": {
+      "inputs": {
+        "nixpkgs": [
+          "bend-frp",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793708264,
+        "narHash": "sha256-nc1M5EKRw6k9xgIsHgsnjkSw/PjU7iD3mdr3OVC/yuI=",
+        "owner": "bendlang",
+        "repo": "bend",
+        "rev": "0ba4e5ec0d3c9e93d653883b9184488468040001",
+        "type": "github"
+      },
+      "original": {
+        "owner": "bendlang",
+        "repo": "bend",
+        "rev": "0ba4e5ec0d3c9e93d653883b9184488468040001",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1783522502,
+        "narHash": "sha256-iffAls3iaNTyJC2faYcUXSI+Gp02cDjYl+MygxKl2GI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "0bb7ec54c8483066ec9d7720e780a5caa71f8612",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "bend-collections": "bend-collections",
+        "bend-crypto": "bend-crypto",
+        "bend-frp": "bend-frp",
+        "bend-json": "bend-json",
+        "bend-radix": "bend-radix",
+        "bend-sha2": "bend-sha2_2",
+        "bend-wire": "bend-wire_4",
+        "nixpkgs": [
+          "bend-frp",
+          "nixpkgs"
+        ]
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
